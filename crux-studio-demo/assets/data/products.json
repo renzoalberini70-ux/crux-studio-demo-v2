@@ -1,0 +1,291 @@
+{
+  "_note": "Productos y fotos reales del Instagram de @cruxxstudio. Precios MOCK en ARS. priceTransfer = 10% off por transferencia.",
+  "currency": "ARS",
+  "freeShippingThreshold": 80000,
+  "products": [
+    {
+      "id": 1,
+      "slug": "charol-negra",
+      "name": "Cartera Charol Negra",
+      "category": "carteras",
+      "price": 42000,
+      "priceTransfer": 37800,
+      "sizes": [
+        "Único"
+      ],
+      "colors": [
+        "Negro"
+      ],
+      "badge": "NUEVO",
+      "images": [
+        "/assets/photos/charol-negra-1.webp",
+        "/assets/photos/charol-negra-2.webp"
+      ],
+      "fallback": "/assets/placeholders/placeholder-bag.svg"
+    },
+    {
+      "id": 2,
+      "slug": "charol-tachas",
+      "name": "Cartera Charol Tachas",
+      "category": "carteras",
+      "price": 45000,
+      "priceTransfer": 40500,
+      "sizes": [
+        "Único"
+      ],
+      "colors": [
+        "Negro",
+        "Bronce",
+        "Plata"
+      ],
+      "badge": "NUEVO",
+      "images": [
+        "/assets/photos/charol-tachas-1.webp",
+        "/assets/photos/charol-tachas-2.webp"
+      ],
+      "fallback": "/assets/placeholders/placeholder-bag.svg"
+    },
+    {
+      "id": 3,
+      "slug": "bandolera-tachas",
+      "name": "Bandolera Charol Tachas",
+      "category": "carteras",
+      "price": 39000,
+      "priceTransfer": 35100,
+      "sizes": [
+        "Único"
+      ],
+      "colors": [
+        "Negro"
+      ],
+      "badge": null,
+      "images": [
+        "/assets/photos/bandolera-tachas-1.webp",
+        "/assets/photos/bandolera-tachas-2.webp"
+      ],
+      "fallback": "/assets/placeholders/placeholder-bag.svg"
+    },
+    {
+      "id": 4,
+      "slug": "morral-crux",
+      "name": "Morral Crux",
+      "category": "accesorios",
+      "price": 26000,
+      "priceTransfer": 23400,
+      "sizes": [
+        "Único"
+      ],
+      "colors": [
+        "Negro"
+      ],
+      "badge": null,
+      "images": [
+        "/assets/photos/morral-crux-1.webp",
+        "/assets/photos/morral-crux-2.webp"
+      ],
+      "fallback": "/assets/placeholders/placeholder-bag.svg"
+    },
+    {
+      "id": 5,
+      "slug": "tote-crux",
+      "name": "Tote Bag Crux",
+      "category": "accesorios",
+      "price": 22000,
+      "priceTransfer": 19800,
+      "sizes": [
+        "Único"
+      ],
+      "colors": [
+        "Negro"
+      ],
+      "badge": null,
+      "images": [
+        "/assets/photos/tote-crux-1.webp",
+        "/assets/photos/tote-crux-2.webp"
+      ],
+      "fallback": "/assets/placeholders/placeholder-tote.svg"
+    },
+    {
+      "id": 6,
+      "slug": "rinonera-tachas",
+      "name": "Riñonera Tachas",
+      "category": "accesorios",
+      "price": 28000,
+      "priceTransfer": 25200,
+      "sizes": [
+        "Único"
+      ],
+      "colors": [
+        "Negro"
+      ],
+      "badge": "ÚLTIMAS",
+      "images": [
+        "/assets/photos/rinonera-tachas-1.webp",
+        "/assets/photos/rinonera-tachas-2.webp"
+      ],
+      "fallback": "/assets/placeholders/placeholder-bag.svg"
+    },
+    {
+      "id": 7,
+      "slug": "remera-oval-blanca",
+      "name": "Remera Oversize Oval Logo",
+      "category": "remeras",
+      "price": 28000,
+      "priceTransfer": 25200,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Blanco"
+      ],
+      "badge": null,
+      "images": [
+        "/assets/photos/remera-oval-blanca-1.webp",
+        "/assets/photos/remera-oval-blanca-2.webp"
+      ],
+      "fallback": "/assets/placeholders/placeholder-tee.svg"
+    },
+    {
+      "id": 8,
+      "slug": "remera-cruxstudio-beige",
+      "name": "Remera Oversize Cruxstudio",
+      "category": "remeras",
+      "price": 28000,
+      "priceTransfer": 25200,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Beige"
+      ],
+      "badge": null,
+      "images": [
+        "/assets/photos/remera-cruxstudio-beige-1.webp",
+        "/assets/photos/remera-cruxstudio-beige-2.webp"
+      ],
+      "fallback": "/assets/placeholders/placeholder-tee.svg"
+    },
+    {
+      "id": 9,
+      "slug": "remera-bubble",
+      "name": "Remera Oversize Bubble",
+      "category": "remeras",
+      "price": 30000,
+      "priceTransfer": 27000,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Celeste",
+        "Blanco"
+      ],
+      "badge": "NUEVO",
+      "images": [
+        "/assets/photos/remera-bubble-1.webp",
+        "/assets/photos/remera-bubble-2.webp"
+      ],
+      "fallback": "/assets/placeholders/placeholder-tee.svg"
+    },
+    {
+      "id": 10,
+      "slug": "musculosa-tattoo",
+      "name": "Musculosa Tattoo",
+      "category": "remeras",
+      "price": 24000,
+      "priceTransfer": 21600,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Negro"
+      ],
+      "badge": "AGOTADO",
+      "images": [
+        "/assets/photos/musculosa-tattoo-1.webp",
+        "/assets/photos/musculosa-tattoo-2.webp"
+      ],
+      "fallback": "/assets/placeholders/placeholder-tee.svg"
+    },
+    {
+      "id": 11,
+      "slug": "hoodie-diego",
+      "name": "Hoodie Diego",
+      "category": "buzos",
+      "price": 58000,
+      "priceTransfer": 52200,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Negro"
+      ],
+      "badge": "NUEVO",
+      "images": [
+        "/assets/photos/hoodie-diego-1.webp",
+        "/assets/photos/hoodie-diego-2.webp"
+      ],
+      "fallback": "/assets/placeholders/placeholder-hoodie.svg"
+    },
+    {
+      "id": 12,
+      "slug": "hoodie-crux-beige",
+      "name": "Hoodie Crux Beige",
+      "category": "buzos",
+      "price": 55000,
+      "priceTransfer": 49500,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Beige"
+      ],
+      "badge": null,
+      "images": [
+        "/assets/photos/hoodie-crux-beige-1.webp",
+        "/assets/photos/hoodie-crux-beige-2.webp"
+      ],
+      "fallback": "/assets/placeholders/placeholder-hoodie.svg"
+    },
+    {
+      "id": 13,
+      "slug": "conjunto-gris",
+      "name": "Conjunto Crux Gris",
+      "category": "buzos",
+      "price": 85000,
+      "priceTransfer": 76500,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Gris"
+      ],
+      "badge": null,
+      "images": [
+        "/assets/photos/conjunto-gris-1.webp",
+        "/assets/photos/conjunto-gris-2.webp"
+      ],
+      "fallback": "/assets/placeholders/placeholder-hoodie.svg"
+    }
+  ]
+}

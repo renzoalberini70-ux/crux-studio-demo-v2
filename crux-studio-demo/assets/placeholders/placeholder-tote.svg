@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000"><defs><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B6068"/><stop offset=".25" stop-color="#F5F6F8"/><stop offset=".45" stop-color="#A9AEB6"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset=".75" stop-color="#6B7079"/><stop offset="1" stop-color="#D9DCE1"/></linearGradient></defs>
+<defs><radialGradient id="v" cx=".5" cy=".45" r=".75"><stop offset="0" stop-color="#232327"/><stop offset="1" stop-color="#0A0A0B"/></radialGradient></defs>
+<rect width="800" height="1000" fill="url(#v)"/>
+<polygon points="400.00,320.00 414.14,415.86 510.00,430.00 414.14,444.14 400.00,540.00 385.86,444.14 290.00,430.00 385.86,415.86" fill="url(#c)" opacity=".9"/>
+<text x="400" y="680" text-anchor="middle" font-family="Archivo, Arial Black" font-weight="900" font-size="92" letter-spacing="-3" fill="#ECE8E1">TOTE</text>
+<text x="40" y="60" font-family="JetBrains Mono, monospace" font-size="18" fill="#8D8A85">CRUX STUDIO — PLACEHOLDER</text>
+<text x="760" y="960" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="18" fill="#8D8A85">SANTA FE, AR</text></svg>

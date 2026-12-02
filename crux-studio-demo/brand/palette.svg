@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720">
+<defs><linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B6068"/><stop offset=".22" stop-color="#F5F6F8"/><stop offset=".4" stop-color="#A9AEB6"/><stop offset=".52" stop-color="#FFFFFF"/><stop offset=".7" stop-color="#6B7079"/><stop offset="1" stop-color="#D9DCE1"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="#0A0A0B"/>
+<text x="30" y="70" font-family="Archivo, Arial Black, sans-serif" font-weight="900" font-size="44" fill="url(#chrome)" letter-spacing="-1">CRUX STUDIO — CHROME / CONCRETE</text>
+<rect x="10" y="120" width="200" height="280" fill="#0A0A0B" stroke="#232327"/>
+<text x="24" y="340" font-family="JetBrains Mono, monospace" font-size="15" fill="#ECE8E1">--asphalt</text>
+<text x="24" y="364" font-family="JetBrains Mono, monospace" font-size="15" fill="#ECE8E1">#0A0A0B</text>
+<text x="24" y="384" font-family="JetBrains Mono, monospace" font-size="12" fill="#ECE8E1" opacity=".7">FONDO</text>
+<rect x="230" y="120" width="200" height="280" fill="#141416" stroke="#232327"/>
+<text x="244" y="340" font-family="JetBrains Mono, monospace" font-size="15" fill="#ECE8E1">--ink</text>
+<text x="244" y="364" font-family="JetBrains Mono, monospace" font-size="15" fill="#ECE8E1">#141416</text>
+<text x="244" y="384" font-family="JetBrains Mono, monospace" font-size="12" fill="#ECE8E1" opacity=".7">SUPERFICIES</text>
+<rect x="450" y="120" width="200" height="280" fill="#232327" stroke="#232327"/>
+<text x="464" y="340" font-family="JetBrains Mono, monospace" font-size="15" fill="#ECE8E1">--graphite</text>
+<text x="464" y="364" font-family="JetBrains Mono, monospace" font-size="15" fill="#ECE8E1">#232327</text>
+<text x="464" y="384" font-family="JetBrains Mono, monospace" font-size="12" fill="#ECE8E1" opacity=".7">BORDES</text>
+<rect x="670" y="120" width="200" height="280" fill="#8D8A85" stroke="#232327"/>
+<text x="684" y="340" font-family="JetBrains Mono, monospace" font-size="15" fill="#0A0A0B">--concrete</text>
+<text x="684" y="364" font-family="JetBrains Mono, monospace" font-size="15" fill="#0A0A0B">#8D8A85</text>
+<text x="684" y="384" font-family="JetBrains Mono, monospace" font-size="12" fill="#0A0A0B" opacity=".7">TEXTO 2°</text>
+<rect x="890" y="120" width="200" height="280" fill="#ECE8E1" stroke="#232327"/>
+<text x="904" y="340" font-family="JetBrains Mono, monospace" font-size="15" fill="#0A0A0B">--bone</text>
+<text x="904" y="364" font-family="JetBrains Mono, monospace" font-size="15" fill="#0A0A0B">#ECE8E1</text>
+<text x="904" y="384" font-family="JetBrains Mono, monospace" font-size="12" fill="#0A0A0B" opacity=".7">TEXTO</text>
+<rect x="10" y="420" width="200" height="280" fill="#F5F6F8" stroke="#232327"/>
+<text x="24" y="640" font-family="JetBrains Mono, monospace" font-size="15" fill="#0A0A0B">--chrome-1</text>
+<text x="24" y="664" font-family="JetBrains Mono, monospace" font-size="15" fill="#0A0A0B">#F5F6F8</text>
+<text x="24" y="684" font-family="JetBrains Mono, monospace" font-size="12" fill="#0A0A0B" opacity=".7">CROMO LUZ</text>
+<rect x="230" y="420" width="200" height="280" fill="#A9AEB6" stroke="#232327"/>
+<text x="244" y="640" font-family="JetBrains Mono, monospace" font-size="15" fill="#0A0A0B">--chrome-2</text>
+<text x="244" y="664" font-family="JetBrains Mono, monospace" font-size="15" fill="#0A0A0B">#A9AEB6</text>
+<text x="244" y="684" font-family="JetBrains Mono, monospace" font-size="12" fill="#0A0A0B" opacity=".7">CROMO MEDIO</text>
+<rect x="450" y="420" width="200" height="280" fill="#5B6068" stroke="#232327"/>
+<text x="464" y="640" font-family="JetBrains Mono, monospace" font-size="15" fill="#ECE8E1">--chrome-3</text>
+<text x="464" y="664" font-family="JetBrains Mono, monospace" font-size="15" fill="#ECE8E1">#5B6068</text>
+<text x="464" y="684" font-family="JetBrains Mono, monospace" font-size="12" fill="#ECE8E1" opacity=".7">CROMO SOMBRA</text>
+<rect x="670" y="420" width="200" height="280" fill="#7DB4EA" stroke="#232327"/>
+<text x="684" y="640" font-family="JetBrains Mono, monospace" font-size="15" fill="#0A0A0B">--ice</text>
+<text x="684" y="664" font-family="JetBrains Mono, monospace" font-size="15" fill="#0A0A0B">#7DB4EA</text>
+<text x="684" y="684" font-family="JetBrains Mono, monospace" font-size="12" fill="#0A0A0B" opacity=".7">ACENTO</text>
+<rect x="890" y="420" width="200" height="280" fill="#5B1621" stroke="#232327"/>
+<text x="904" y="640" font-family="JetBrains Mono, monospace" font-size="15" fill="#ECE8E1">--oxblood</text>
+<text x="904" y="664" font-family="JetBrains Mono, monospace" font-size="15" fill="#ECE8E1">#5B1621</text>
+<text x="904" y="684" font-family="JetBrains Mono, monospace" font-size="12" fill="#ECE8E1" opacity=".7">ACENTO 2°</text>
+</svg>
